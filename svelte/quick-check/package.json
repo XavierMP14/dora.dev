@@ -11,7 +11,7 @@
   "devDependencies": {
     "@sveltejs/vite-plugin-svelte": "5.x.x",
     "sass": "^1.69.7",
-    "svelte": "5.0.x",
+    "svelte": "5.55.x",
     "vite": "6.x.x"
   },
   "dependencies": {
